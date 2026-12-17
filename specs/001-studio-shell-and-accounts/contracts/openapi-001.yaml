@@ -1,0 +1,134 @@
+openapi: 3.1.0
+info:
+  title: TK Studio - Shell, Accounts, Proxy & Chat Gateway API
+  version: 0.1.0
+paths:
+  /healthz:
+    get:
+      summary: Health check endpoint
+      responses:
+        "200":
+          description: Server healthy
+  /studio:
+    get:
+      summary: Serve Web Studio Light UI (HTML)
+      responses:
+        "200":
+          description: HTML page
+  /studio/api/bootstrap:
+    get:
+      summary: Initial studio state (accounts summary, driver status, proxy, gemini)
+      responses:
+        "200":
+          description: Bootstrap JSON payload
+  /studio/api/accounts:
+    get:
+      summary: List accounts in pool
+      responses:
+        "200":
+          description: Array of accounts
+    post:
+      summary: Add new account with cookies
+      responses:
+        "201":
+          description: Account created
+  /studio/api/accounts/{account_id}/check:
+    post:
+      summary: Verify account session & cookies
+      responses:
+        "200":
+          description: Check result
+  /studio/api/accounts/{account_id}/quota:
+    get:
+      summary: Fetch account remaining quota
+      responses:
+        "200":
+          description: Quota info
+  /studio/api/accounts/{account_id}/toggle:
+    post:
+      summary: Enable or disable an account
+      responses:
+        "200":
+          description: Updated account
+  /studio/api/accounts/{account_id}/reset:
+    post:
+      summary: Reset account cooldown/error state
+      responses:
+        "200":
+          description: Reset account
+  /studio/api/cookie-connect:
+    post:
+      summary: Receive cookies from Chrome Extension
+      responses:
+        "200":
+          description: Account imported/updated
+  /admin/extension.zip:
+    get:
+      summary: Download Chrome Extension ZIP for one-click cookie import
+      responses:
+        "200":
+          description: ZIP archive
+  /studio/api/proxy/config:
+    get:
+      summary: Get current proxy config (password masked)
+      responses:
+        "200":
+          description: Proxy config
+    post:
+      summary: Update proxy config
+      responses:
+        "200":
+          description: Saved
+  /studio/api/proxy/test:
+    post:
+      summary: Test proxy connectivity and latency
+      responses:
+        "200":
+          description: Latency and status
+  /studio/api/gemini/config:
+    get:
+      summary: Get Gemini config (key masked)
+      responses:
+        "200":
+          description: Gemini config
+    post:
+      summary: Save Gemini API key
+      responses:
+        "200":
+          description: Saved
+  /studio/api/gemini/test:
+    post:
+      summary: Verify Gemini API key connectivity
+      responses:
+        "200":
+          description: Connection test result
+  /studio/api/driver:
+    get:
+      summary: Get BrowserDriver (Chromium/CDP) status
+      responses:
+        "200":
+          description: Driver status
+  /admin/tasks/{task_id}/cancel:
+    post:
+      summary: Cancel a running background task
+      responses:
+        "200":
+          description: Task cancelled
+  /v1/models:
+    get:
+      summary: List available models (OpenAI-compatible)
+      responses:
+        "200":
+          description: Model list
+  /v1/chat/completions:
+    post:
+      summary: OpenAI-compatible chat completions
+      responses:
+        "200":
+          description: Chat completion response
+  /v1/responses:
+    post:
+      summary: OpenAI Responses API compatible endpoint
+      responses:
+        "200":
+          description: Responses output

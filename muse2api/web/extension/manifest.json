@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "TK Studio Cookie Connect",
+  "version": "1.0.0",
+  "description": "Import Muse.ai session cookies into TK Studio in one click.",
+  "permissions": ["cookies", "activeTab"],
+  "host_permissions": ["https://*.muse.ai/*", "http://127.0.0.1/*", "http://localhost/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

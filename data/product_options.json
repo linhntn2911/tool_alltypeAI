@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "id": "home_appliances",
+      "label": "Đồ gia dụng"
+    },
+    {
+      "id": "beauty",
+      "label": "Mỹ phẩm & Làm đẹp"
+    },
+    {
+      "id": "fashion",
+      "label": "Thời trang & Phụ kiện"
+    },
+    {
+      "id": "food_beverage",
+      "label": "Thực phẩm & Đồ uống"
+    },
+    {
+      "id": "tech",
+      "label": "Công nghệ & Phụ kiện số"
+    }
+  ],
+  "interaction_modes": [
+    {
+      "id": "hold",
+      "label": "Cầm trên tay giới thiệu"
+    },
+    {
+      "id": "use",
+      "label": "Sử dụng trực tiếp"
+    },
+    {
+      "id": "unbox",
+      "label": "Mở hộp / Trình diễn chi tiết"
+    },
+    {
+      "id": "flatlay",
+      "label": "Đặt trên bàn / Flatlay"
+    }
+  ],
+  "dialogue_regions": [
+    {
+      "id": "nam",
+      "label": "Miền Nam (nha, hen, thiệt, xài...)"
+    },
+    {
+      "id": "bac",
+      "label": "Miền Bắc (nhé, nhỉ, ạ, chuẩn chỉnh...)"
+    }
+  ],
+  "color_presets": [
+    {
+      "id": "bright_sales",
+      "label": "Sáng bán hàng (Bright Sales)"
+    },
+    {
+      "id": "natural",
+      "label": "Tự nhiên (Neutral)"
+    }
+  ],
+  "styles": [
+    {
+      "id": "tiktok_fast",
+      "name": "Review TikTok Nhịp Nhanh",
+      "tone": "năng động, bắt trend, hook 3 giây đầu"
+    },
+    {
+      "id": "storytelling",
+      "name": "Kể Chuyện Trải Nghiệm",
+      "tone": "chân thật, gần gũi, chia sẻ cảm nhận cá nhân"
+    },
+    {
+      "id": "expert_unbox",
+      "name": "Chuyên Gia Đánh Giá & Unbox",
+      "tone": "chuyên nghiệp, chi tiết thông số và công dụng"
+    },
+    {
+      "id": "problem_solution",
+      "name": "Nêu Vấn Đề → Giải Pháp",
+      "tone": "đánh trúng nỗi đau khách hàng rồi đưa sản phẩm"
+    }
+  ]
+}

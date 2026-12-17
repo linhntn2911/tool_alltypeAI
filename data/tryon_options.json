@@ -1,0 +1,40 @@
+{
+  "counts": [
+    {
+      "value": 1,
+      "label": "1 ảnh"
+    },
+    {
+      "value": 2,
+      "label": "2 biến thể"
+    },
+    {
+      "value": 3,
+      "label": "3 biến thể"
+    },
+    {
+      "value": 4,
+      "label": "4 biến thể"
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "keep_original",
+      "label": "Giữ theo ảnh gốc",
+      "prompt_suffix": "giữ nguyên bối cảnh và phông nền gốc của ảnh người mẫu",
+      "remove_background": false
+    },
+    {
+      "id": "studio_solid",
+      "label": "Nền đặc Studio",
+      "prompt_suffix": "phông nền studio trơn tối giản, ánh sáng studio đều và sắc nét",
+      "remove_background": false
+    },
+    {
+      "id": "transparent_png",
+      "label": "Tách nền (PNG)",
+      "prompt_suffix": "nền trắng đồng nhất dễ tách phông",
+      "remove_background": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>TK Studio Cookie Connect</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; width: 300px; margin: 0; padding: 14px; background: #F6F8FB; color: #0F172A; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px; }
+    h3 { margin: 0 0 8px; font-size: 15px; }
+    input { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #CBD5E1; border-radius: 6px; margin-bottom: 10px; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 8px; background: #2563EB; color: #FFFFFF; font-weight: 600; cursor: pointer; }
+    #status { margin-top: 8px; font-size: 12px; color: #475569; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3>TK Studio Cookie Connect</h3>
+    <input id="label" type="text" value="Muse Account" placeholder="Tên tài khoản">
+    <input id="server" type="text" value="http://127.0.0.1:8000" placeholder="Server URL">
+    <button id="connectBtn">Gửi Cookie về TK Studio</button>
+    <div id="status"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

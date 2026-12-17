@@ -1,0 +1,523 @@
+{
+  "categories": [
+    "Style Đã Tạo (201–257)",
+    "Tin tức Công nghệ",
+    "Người que & Vẽ tay",
+    "Kể chuyện & Bí ẩn",
+    "Đa dụng (Mọi chủ đề)",
+    "Giáo dục & Tài chính",
+    "Quảng cáo & Bán hàng",
+    "Văn hóa Việt Nam",
+    "Đời sống & Giải trí"
+  ],
+  "templates": [
+    {
+      "id": "001",
+      "name": "Hố đen giả định",
+      "description": "khoa học vũ trụ / \"nếu như\"",
+      "category": "Giáo dục & Tài chính"
+    },
+    {
+      "id": "004",
+      "name": "Hồ sơ bí ẩn đêm bão",
+      "description": "bí ẩn / vụ án chưa giải",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "005",
+      "name": "Zoom thang đo vũ trụ",
+      "description": "khoa học phổ thông / thang đo vũ trụ",
+      "category": "Giáo dục & Tài chính"
+    },
+    {
+      "id": "006",
+      "name": "Bản đồ giấy da & Chibi dẫn sử",
+      "description": "lịch sử / chiến tranh cổ đại",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "007",
+      "name": "Truyện tin nhắn",
+      "description": "truyện tin nhắn / cảm xúc gia đình",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "009",
+      "name": "Bảng terminal xanh lãi kép",
+      "description": "tài chính cá nhân",
+      "category": "Giáo dục & Tài chính"
+    },
+    {
+      "id": "010",
+      "name": "Platformer pixel 8-bit CRT",
+      "description": "game / danh sách đếm ngược",
+      "category": "Đời sống & Giải trí"
+    },
+    {
+      "id": "011",
+      "name": "Giấy cắt dán giải thích",
+      "description": "giải thích tâm lý / phát triển bản thân",
+      "category": "Người que & Vẽ tay"
+    },
+    {
+      "id": "012",
+      "name": "Thuỷ mặc trích dẫn",
+      "description": "truyền cảm hứng / trích dẫn triết lý",
+      "category": "Đời sống & Giải trí"
+    },
+    {
+      "id": "015",
+      "name": "Diorama 3D tua nhanh công trình",
+      "description": "quảng cáo nhà thầu xây dựng",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "017",
+      "name": "Siêu anh hùng truyện tranh",
+      "description": "y tế / nha khoa",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "021",
+      "name": "Gieo hạt thành nhà",
+      "description": "tài chính / vay mua nhà",
+      "category": "Giáo dục & Tài chính"
+    },
+    {
+      "id": "022",
+      "name": "Băng VHS nửa đêm",
+      "description": "kinh dị analog",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "024",
+      "name": "Vách hang dưới ánh đuốc",
+      "description": "lịch sử / tiền sử",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "027",
+      "name": "Bóc tách cơ khí 3D",
+      "description": "giải thích kỹ thuật / khoa học",
+      "category": "Giáo dục & Tài chính"
+    },
+    {
+      "id": "029",
+      "name": "Phim câm kinh dị",
+      "description": "truyện kinh dị ngắn",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "042",
+      "name": "Áp phích Bauhaus phá ngộ nhận",
+      "description": "môi giới vay mua nhà",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "046",
+      "name": "Màu nước phác hoạ",
+      "description": "bất động sản cao cấp",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "047",
+      "name": "Origami tự gấp dưới đèn bàn",
+      "description": "môi giới bất động sản",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "049",
+      "name": "Đảo voxel isometric lơ lửng",
+      "description": "thiết kế sân vườn / cảnh quan",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "055",
+      "name": "Thế giới kẹo 3D lông xù",
+      "description": "dịch vụ tắm thú cưng tận nhà",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "059",
+      "name": "Phông nền anime gió lộng",
+      "description": "truyện anime / truyền cảm hứng",
+      "category": "Kể chuyện & Bí ẩn"
+    },
+    {
+      "id": "072",
+      "name": "Đất sét 3D macro mờ tiền cảnh",
+      "description": "quảng cáo tiệm văn phòng phẩm / quà tặng",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "093",
+      "name": "Gạch nhựa 3D stop-motion",
+      "description": "cửa hàng đồ chơi / sự kiện thiếu nhi",
+      "category": "Quảng cáo & Bán hàng"
+    },
+    {
+      "id": "107",
+      "name": "Hàng Trống khí tượng",
+      "description": "viet-nam",
+      "category": "Văn hóa Việt Nam"
+    },
+    {
+      "id": "120",
+      "name": "Vở ô li sống dậy",
+      "description": "mẹo học / mẹo tiền / giáo dục",
+      "category": "Văn hóa Việt Nam"
+    },
+    {
+      "id": "124",
+      "name": "Mực tàu tỉ số",
+      "description": "multi-style",
+      "category": "Đa dụng (Mọi chủ đề)"
+    },
+    {
+      "id": "136",
+      "name": "Sticker bom tin nóng",
+      "description": "tin nhanh / mẹo / chuyện tiền bạc đời thường",
+      "category": "Tin tức Công nghệ"
+    },
+    {
+      "id": "143",
+      "name": "Bốn khung địa chấn",
+      "description": "hài ngắn / chuỗi nguyên nhân / bốn bước",
+      "category": "Người que & Vẽ tay"
+    },
+    {
+      "id": "201",
+      "name": "Tin Tức & Hồ Sơ Pro",
+      "description": "tin tức / hồ sơ nhân vật / thời sự",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "202",
+      "name": "Aurora Glass Bento",
+      "description": "AI / công nghệ / sản phẩm số",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "203",
+      "name": "Kể Chuyện Điện Ảnh Amber",
+      "description": "storytelling / tiểu sử / sự kiện lớn",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "204",
+      "name": "Clean Tech SaaS UI",
+      "description": "phần mềm / hướng dẫn / SaaS",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "205",
+      "name": "Review & Bán Hàng Spotlight",
+      "description": "review sản phẩm / bán hàng / ưu đãi",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "206",
+      "name": "Giáo Dục & Kiến Thức Blueprint",
+      "description": "giáo dục / khoa học / phá ngộ nhận",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "207",
+      "name": "Tài Chính & Dữ Liệu Dashboard",
+      "description": "tài chính / kinh doanh / phân tích số liệu",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "208",
+      "name": "Người Que Doodle Pro",
+      "description": "giải thích / mẹo hay / đời thường",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "209",
+      "name": "Paper Cut Craft Pastel",
+      "description": "thủ công / đời sống / mẹo gia đình",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "210",
+      "name": "Pro Max Hook Bùng Nổ",
+      "description": "hook mạnh / công nghệ / so sánh tương phản",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "211",
+      "name": "Terminal Dev CLI",
+      "description": "lập trình / AI / công cụ dev",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "212",
+      "name": "Sức Khỏe & Đời Sống Zen",
+      "description": "sức khỏe / thói quen / lifestyle",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "213",
+      "name": "Keynote Titanium Bento",
+      "description": "Nền đen titanium `#090B10` ánh sáng viền mảnh, lưới thẻ Bento trượt mượt từng thông số phần cứng & con số nhảy tốc độ.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "214",
+      "name": "Tạp Chí Công Nghệ Editorial",
+      "description": "Nền giấy sáng tạp chí tech, lưới đen mảnh sắc nét, thẻ tin tức cắt lớp kèm nét bút đỏ SVG tự khoanh điểm nóng.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "215",
+      "name": "Bóc Tách Tia X Phần Cứng 3D",
+      "description": "Nền xanh kỹ thuật đậm, mô hình khối thiết bị 3D tách lớp giữa không gian kèm tia quét cyan và nhãn callout.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "216",
+      "name": "Mạng Nơ-ron & AI Agent Flow",
+      "description": "Nền tối tím-lam `#0B0F1F`, sơ đồ node AI phát sáng có hạt dữ liệu chạy dọc đường nối mô phỏng luồng suy luận.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "217",
+      "name": "Đua Bảng Xếp Hạng Model AI",
+      "description": "Giao diện so kè chỉ số AI sắc nét, các thanh bar điểm chuẩn chạy tăng tốc & huy hiệu quán quân bật sáng ở cảnh cao trào.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "218",
+      "name": "Hộp Prompt Ra Kết Quả AI",
+      "description": "Chia đôi màn hình: trên là thanh nhập Prompt gõ chữ phát sáng, dưới là khung kết quả trực quan bật ra ngay khi nhấn Run.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "219",
+      "name": "Người Que Phấn Trắng Nền Đen",
+      "description": "Nền than chì `#141619` tối giản, người que nét phấn trắng đậm kèm 1 điểm nhấn đỏ/vàng, diễn cảm cực bắt mắt trên Shorts/TikTok.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "220",
+      "name": "Bảng Trắng Bút Lông Tự Vẽ",
+      "description": "Nền bảng trắng sạch `#FFFFFF`, các hình người que & sơ đồ SVG tự vẽ lộ nét như bút lông đen kèm highlight vàng.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "221",
+      "name": "Người Que Dẫn Chuyện · Lật Tẩy Ngộ Nhận",
+      "description": "1 nhân vật người que dẫn chương trình duy nhất ở sân khấu sáng `#F8FAFC`, đổi tư thế & sắc mặt khớp từng beat khi lật tẩy ngộ nhận -> sự thật.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "222",
+      "name": "Hồ Sơ Cắt Dán & Chỉ Đỏ Vox",
+      "description": "Nền giấy hồ sơ báo cũ, ảnh/tài liệu đính băng keo washi, sợi chỉ đỏ SVG tự kéo nối các mốc sự kiện.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "223",
+      "name": "Phim Noir Đèn Rọi & Mưa Rơi",
+      "description": "Không khí điện ảnh Noir đen-xám có hạt phim, mưa rơi nhẹ và luồng đèn spotlight rọi vào chi tiết câu chuyện kèm 1 màu đỏ nhấn.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "224",
+      "name": "Truyện Tranh Lật Khung Comic",
+      "description": "Trang truyện tranh 3–4 khung viền đen góc vát, lớp chấm halftone retro & từ tượng thanh Comic bật cảnh cực cuốn.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "225",
+      "name": "Chữ Động Nhịp Nhanh Swiss",
+      "description": "Kinetic Typography kiểu Thụy Sĩ siêu sạch: chữ đậm phóng nhịp theo từng câu, khối hình học tối giản & đảo màu tương phản ở điểm lật ý.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "226",
+      "name": "Thẻ Checklist Notion Sạch",
+      "description": "Giao diện ghi chú tối giản kiểu Notion/Linear trên nền sáng `#FBFBF9`, danh sách tự tích dấu ✓ xanh theo từng ý nói.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "227",
+      "name": "Thẻ Quote & Sóng Âm Podcast",
+      "description": "Nền gradient sâu dịu mắt, thẻ trích dẫn giữa khung highlight sáng từng cụm từ đang nói kèm sóng âm thanh chuyển động thực.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "228",
+      "name": "Paper Grid Tech & Mascot",
+      "description": "Nền giấy kem kẻ ô, thẻ vector viền đen bóng cứng, phụ đề chạy nhấn màu đỏ, sân khấu minh họa SVG & nhân vật 2D góc phải.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "229",
+      "name": "Blueprint Grid AI & Robot Host",
+      "description": "Nền lưới kỹ thuật xanh nhạt `#EEF4FF`, thẻ vector viền đậm bóng cobalt, phụ đề chạy chữ cyan & chú Robot AI mini dẫn chuyện góc phải.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "230",
+      "name": "Dark Grid Mystery & Detective Host",
+      "description": "Nền lưới tối xám than `#13161F`, thẻ hồ sơ tối viền sáng bóng cứng, phụ đề nhấn vàng hổ phách & mascot thám tử soi kính lúp góc phải.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "231",
+      "name": "Sketchbook Grid & Chibi Doodle Host",
+      "description": "Nền vở ô ly trắng ngà kẻ xanh nhạt, hình vẽ SVG tự lộ nét, phụ đề bút dạ quang & nhân vật Doodle chibi băng trán cam góc phải.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "232",
+      "name": "Pastel Bento Grid & Creator Host",
+      "description": "Nền kem sáng kẻ lưới tinh tế, lưới thẻ Bento pastel viền đen bóng cứng, phụ đề nổi màu nhấn & mascot Creator đeo tai nghe góc phải.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "233",
+      "name": "Mascot Gõ Kính & Ép Chọn A/B",
+      "description": "Nền giấy kem kẻ ô, hai thẻ lựa chọn A/B tông dịu sắc nét, thanh đếm tiến độ mảnh và Chibi Mascot gõ kính liếc mắt chờ bạn chọn.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "234",
+      "name": "Mascot Đồng Phạm Thì Thầm POV",
+      "description": "Không gian bàn đêm ánh đèn hổ phách ấm, Chibi Mascot suỵt bí mật ở phía trên và tờ hồ sơ kem trượt mượt lên rõ nét ở giữa khung.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "235",
+      "name": "Mascot Trao Tận Tay Vật Phẩm POV",
+      "description": "Nền studio sáng sạch `#F8FAFC`, Chibi Mascot giơ từng thẻ công cụ nổi khối sắc nét ra tiền cảnh trao người xem kèm khay tiến độ 3 món ở đáy.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "236",
+      "name": "Mascot Giám Khảo Chấm Điểm Trực Tiếp",
+      "description": "Bảng điểm Scoreboard tối phía trên, thẻ câu hỏi sạch ở giữa kèm thanh timer mượt, dấu đóng ✓/✗ và Chibi Giám Khảo bên dưới.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "237",
+      "name": "Mascot Vẽ Kính & Chỉ Nút Người Xem",
+      "description": "Thẻ nội dung sáng gọn `#F7F8FC`, vệt bút dạ quang vàng tô sáng từ khóa mượt mà và Chibi Mascot cầm bút chỉ nút Lưu/Tim ở cuối.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "238",
+      "name": "Editorial Tab UI & Avatar Dock",
+      "description": "Nền kem lưới chấm `#FAF8F5`, thanh Tab có icon màu sắc nét, sơ đồ nhánh SVG nối liền + Terminal tối + đồng hồ đo lớn, và Narrator Avatar Dock cố định ở đáy.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "239",
+      "name": "Con Trỏ Tương Tác App Walkthrough",
+      "description": "Mô phỏng màn hình ứng dụng sáng `#F8FAFC` / `#EEF2F7 -> #E2E8F0` kết hợp con trỏ chuột SVG mượt mà tự bám tâm nút qua `VideoScene.snapCenter`, bật Live Preview biểu đồ & kết quả tức thì.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "240",
+      "name": "Mindmap Thu Phóng Node Canvas",
+      "description": "Bảng vẽ lưới kiến trúc sáng `#F4F6FB`, điểm nhấn chàm `#4F46E5`, đường nối Bezier có hạt chạy liên tục và camera pan/zoom mượt từ Ý trung tâm lần lượt phóng to vào từng nhánh rồi thu toàn cảnh.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "241",
+      "name": "Đối Chiếu Hai Cực · Đấu Trường Sai vs Đúng",
+      "description": "Bố cục chia đôi tương phản cực rõ trên nền trắng ngà `#F8FAFC`: Thẻ Sai/Lầm tưởng (đỏ nhạt `#FEF2F2` ❌) đấu trực tiếp Thẻ Đúng/Giải pháp (xanh ngọc `#ECFDF5` ✅), kèm thanh đo chỉ số và mộc chốt.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "242",
+      "name": "Phân Tích Báo Chí Vox & Biểu Đồ Timeline",
+      "description": "Tạp chí điều tra *Vox* sáng `#F5F0E6` với dải ruy băng đỏ `#B91C1C`, tiêu đề `'Playfair Display'` quét dạ quang vàng `#FDE047`, trục Timeline dọc & biểu đồ SVG tự vẽ.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "243",
+      "name": "Chat Trợ Lý Kép & Bảng Trực Quan",
+      "description": "Khung chat Workspace bo 28px trên nền gradient ngọc trai `#EFF6FF -> #F8FAFC` chia 2 tầng khít: Luồng hội thoại chữ to ở trên + Bảng Trực Quan hóa (checklist/đồng hồ/so sánh) lấp đầy nửa dưới — 0% khoảng trắng chết.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "244",
+      "name": "Breaking News Studio & Ticker",
+      "description": "Sân khấu truyền hình Navy `#0A1628` có bản đồ radar SVG, sân khấu trực quan đa dạng từng cảnh (biểu đồ / sơ đồ / so sánh), Lower-Third gắn Avatar + Tên kênh & Ticker đỏ chạy chữ đáy.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "245",
+      "name": "Morning News Briefing Card",
+      "description": "Tờ điểm tin sáng `#F7F4ED` bố cục Bento Tạp chí giàu thị giác: Header gắn Avatar + Tên kênh, tít `'Playfair Display'` quét dạ quang `#FDE047`, thẻ Lead có biểu đồ SVG + 2 thẻ cột đối xứng.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "246",
+      "name": "Verified Post & Host Take",
+      "description": "Nền Slate Đêm `#0F172A -> #1E293B` làm nổi bật Thẻ Bài Đăng Xác Minh trắng `#FFFFFF` có khung đồ họa sáng `#F1F5F9` (`flex: 1`: Biểu đồ / Sơ đồ Node / So sánh / Bento 2×2) + Host Take Dock `#1E1B4B` gọn ở đáy.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "247",
+      "name": "Urgent Signal & Market Radar",
+      "description": "Giao diện Radar phòng phân tích `#090D16` phát sáng Cyan `#06B6D4` & Vàng `#F59E0B`, Avatar PiP + sóng âm nhảy nhịp, Sân khấu Biểu đồ Telemetry lớn (`flex: 1`) & Ma trận Hành động 2 cột gọn gàng.",
+      "category": "Style Đã Tạo (201–257)"
+    },
+    {
+      "id": "248",
+      "name": "Editorial Clipping & Host Dock",
+      "description": "Nửa trên Bàn Hồ Sơ Cắt Dán Báo Giấy `#ECE7DF` xếp lớp 2 mẩu báo xoay nhẹ có băng keo dán, vòng mực đỏ SVG & đồ thị nhỏ; Nửa dưới Sân Khấu Host Tối `#141824` gắn Avatar 184px + Tên kênh.",
+      "category": "Style Đã Tạo (201–257)"
+    }
+  ],
+  "durations": [
+    {
+      "seconds": 30,
+      "label": "30 giây (Short)"
+    },
+    {
+      "seconds": 45,
+      "label": "45 giây (Reels)"
+    },
+    {
+      "seconds": 60,
+      "label": "60 giây (Tiêu chuẩn)"
+    },
+    {
+      "seconds": 90,
+      "label": "90 giây (Kể chuyện)"
+    }
+  ],
+  "aspect_ratios": [
+    {
+      "id": "9:16",
+      "label": "9:16 (TikTok)"
+    },
+    {
+      "id": "16:9",
+      "label": "16:9 (YouTube)"
+    },
+    {
+      "id": "1:1",
+      "label": "1:1 (Vuông)"
+    }
+  ],
+  "audio_modes": [
+    {
+      "id": "voice_bgm_sfx",
+      "label": "Giọng + Nhạc nền + SFX"
+    },
+    {
+      "id": "voice_only",
+      "label": "Chỉ giọng đọc AI"
+    },
+    {
+      "id": "voice_sfx",
+      "label": "Giọng + SFX"
+    }
+  ]
+}

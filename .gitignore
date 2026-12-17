@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Sensitive user data & runtime artifacts (keep data/*.json catalogs)
+data/settings.json
+data/api_key
+data/*.db
+data/*.db-*
+data/*.png
+data/*.jpg
+data/media/
+*.log
+
+# Secrets & local IDE state
+.env
+.env.*
+.gemini/
+
+# Large local sample binary
+TK Studio.exe

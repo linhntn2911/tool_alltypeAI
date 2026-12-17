@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TK Studio — Creative AI Workspace</title>
+  <link rel="stylesheet" href="/web/css/theme.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-left">
+          <div class="brand-logo">TK</div>
+          <div>
+            <div class="brand-title">TK Studio</div>
+            <div class="brand-sub">Local AI Creative Suite</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-title">Sáng tạo</div>
+        <button class="nav-item active" data-view="image-gen">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            Tạo hình ảnh
+          </span>
+        </button>
+        <button class="nav-item" data-view="outfit-swap">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+            Thay đổi trang phục
+          </span>
+        </button>
+        <button class="nav-item" data-view="video-gen">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            Tạo video
+          </span>
+        </button>
+        <button class="nav-item" data-view="video-ai-studio">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg>
+            Video AI Studio
+          </span>
+        </button>
+        <button class="nav-item" data-view="product-review">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Review Affiliate
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8"/><path d="M2 7h20v4H2z"/></svg>
+            Video Drama
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            Hài Thú Nhân Hóa
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            Hài Roblox &amp; Minecraft
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Thế Giới Động Vật
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+            Kiến Thức &amp; Nếu Như
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            Tạo Truyện Chữ AI
+          </span>
+        </button>
+        <button class="nav-item" data-view="voice">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+            Giọng Nói AI (Local)
+          </span>
+        </button>
+        <button class="nav-item" data-view="upcoming">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            Workflow AI
+          </span>
+        </button>
+
+        <div class="nav-group-title">Quản lý</div>
+        <button class="nav-item" data-view="library">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Thư viện
+          </span>
+          <span class="pill-green" id="nav-media-count">0</span>
+        </button>
+        <button class="nav-item" data-view="chat-test">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Gateway (/v1)
+          </span>
+          <span class="pill-green" id="nav-logs-count">0</span>
+        </button>
+
+        <div class="nav-group-title">Tài khoản &amp; API của bạn</div>
+        <button class="nav-item" data-view="accounts">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Tài khoản
+          </span>
+          <span class="pill-green" id="nav-acc-count">0</span>
+        </button>
+        <button class="nav-item" data-view="accounts">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+            Kết nối Muse.ai
+          </span>
+          <span class="pill-green" id="nav-muse-count">0</span>
+        </button>
+        <button class="nav-item" data-view="accounts">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            Settings &amp; Proxy
+          </span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <strong>Trạng thái Pool</strong>
+            <button class="btn btn-secondary btn-sm" style="height:22px; padding:0 7px;" onclick="refreshBootstrap()">↻</button>
+          </div>
+          <div class="status-row"><span>Muse.ai</span><strong id="sb-pool" style="color:var(--success)">0/0 sẵn sàng</strong></div>
+          <div class="status-row"><span>Driver CDP</span><strong id="sb-driver">Checking</strong></div>
+          <div class="status-row"><span>Proxy</span><strong id="sb-proxy">Direct</strong></div>
+          <div class="status-row"><span>Gemini</span><strong id="sb-gemini">Chưa bật</strong></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="top-bar">
+        <div class="top-left">
+          <span class="top-pill-title"><span class="dot-live"></span> TK Studio — Local Workspace</span>
+        </div>
+        <div class="top-right">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="search-box" type="text" placeholder="Tìm kiếm trong thư viện, lịch sử...">
+          </div>
+          <a class="btn btn-secondary btn-sm" href="/admin/extension.zip">Extension (.zip)</a>
+          <button class="pill-green" style="border:0; cursor:pointer; padding:6px 12px;" onclick="switchView('accounts')" id="top-pool-pill">
+            Tài khoản (0/0 bật)
+          </button>
+        </div>
+      </header>
+
+      <div class="content-body">
+        <!-- View 1: Tạo hình ảnh -->
+        <section id="view-image-gen" class="view-panel active">
+          <div class="studio-3col">
+            <!-- Col 1: Controls -->
+            <div class="col-scroll">
+              <div class="navy-card">
+                <div class="navy-card-header">
+                  <span>Prompt * <span id="prompt-chars" style="font-weight:400; opacity:0.8;">0 ký tự</span></span>
+                  <button class="pill-white-btn" onclick="enhancePrompt()">AI nâng cấp prompt</button>
+                </div>
+                <div class="navy-card-body">
+                  <textarea id="img-prompt" rows="4" placeholder="Mô tả hình ảnh bạn muốn tạo hoặc tải ảnh tham chiếu..."></textarea>
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-top:8px;">
+                    <div style="display:flex; gap:6px; align-items:center;">
+                      <button class="btn btn-secondary btn-sm" title="Thư viện prompt mẫu" onclick="openPromptTemplates()">📚 Mẫu</button>
+                      <button class="btn btn-danger btn-sm" onclick="document.getElementById('img-prompt').value=''; updatePromptChars();">Xóa</button>
+                    </div>
+                    <label style="display:flex; align-items:center; gap:5px; font-size:11.5px; color:var(--text-secondary);">
+                      <input id="img-batch" type="checkbox" style="width:auto;"> Hàng loạt (mỗi dòng 1 prompt)
+                    </label>
+                  </div>
+
+                  <div class="field-header">
+                    <span>Prompt loại trừ</span>
+                    <span class="pill-green">Negative</span>
+                  </div>
+                  <input id="img-negative" type="text" placeholder="VD: mờ, méo tay, chữ, watermark, thấp chất lượng">
+
+                  <div class="field-header">
+                    <span>Ảnh tham chiếu</span>
+                    <span class="pill-green" id="ref-count-pill">Tối đa 4 • giữ nhân vật / bố cục</span>
+                  </div>
+                  <input id="ref-files-input" type="file" accept="image/*" multiple style="display:none;">
+                  <div class="dropzone" onclick="document.getElementById('ref-files-input').click()">Nhấn hoặc kéo thả ảnh vào đây</div>
+                </div>
+              </div>
+
+              <div class="navy-card">
+                <div class="navy-card-header">
+                  <span>Cấu hình tạo ảnh</span>
+                  <span class="pill-teal">Muse Image</span>
+                </div>
+                <div class="navy-card-body">
+                  <div class="field-header" style="margin-top:0;">
+                    <span>Phong cách nghệ thuật</span>
+                    <span class="pill-green" id="selected-style-pill">Mặc định • Tự nhiên</span>
+                  </div>
+                  <div class="style-picker" onclick="toggleStyleDropdown()">
+                    <div>
+                      <strong id="selected-style-name">Mặc định</strong>
+                      <div id="selected-style-sub" style="font-size:11px; color:var(--text-muted);">Tự nhiên</div>
+                    </div>
+                    <span style="font-size:12px; color:var(--text-secondary);">Đổi ▾</span>
+                  </div>
+                  <div id="style-dropdown" class="style-dropdown"></div>
+
+                  <div class="field-header">
+                    <span>Nguồn tài khoản AI tạo ảnh *</span>
+                    <span class="pill-green">Muse AI</span>
+                  </div>
+                  <div class="account-status-card">
+                    <span style="font-weight:600; font-size:12px;">Tài khoản Muse AI</span>
+                    <span id="cfg-pool-ready" style="font-size:11.5px; color:var(--success); font-weight:600;">● 0/0 TK sẵn sàng ✓</span>
+                  </div>
+                  <div style="display:flex; gap:6px; margin-bottom:6px;">
+                    <select id="pool-account-select" style="flex:1;">
+                      <option value="">🔄 Tự động xoay vòng tài khoản...</option>
+                    </select>
+                    <button class="btn btn-secondary btn-sm" onclick="switchView('accounts')">Quản lý TK</button>
+                  </div>
+                  <select id="img-provider">
+                    <option value="auto">Nguồn: Tự động (Gemini / Muse)</option>
+                    <option value="muse">Nguồn: Muse AI (Cookie Pool)</option>
+                    <option value="gemini">Nguồn: Gemini Multimodal</option>
+                    <option value="imagen3">Nguồn: Google Imagen 3</option>
+                  </select>
+
+                  <div class="field-header">
+                    <span>Tỷ lệ khung hình</span>
+                    <span class="pill-green" id="ratio-label">9:16 • Dọc Reels/TikTok</span>
+                  </div>
+                  <div class="ratio-grid">
+                    <button class="ratio-btn" data-ratio="1:1">1:1</button>
+                    <button class="ratio-btn" data-ratio="16:9">16:9</button>
+                    <button class="ratio-btn active" data-ratio="9:16">9:16</button>
+                    <button class="ratio-btn" data-ratio="4:3">4:3</button>
+                    <button class="ratio-btn" data-ratio="3:4">3:4</button>
+                    <button class="ratio-btn" data-ratio="3:2">3:2</button>
+                  </div>
+
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px;">
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Số ảnh / prompt</span></div>
+                      <select id="img-count">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="4">4</option>
+                      </select>
+                    </div>
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Phông nền</span></div>
+                      <select id="img-bg-mode">
+                        <option value="default">Mặc định</option>
+                        <option value="remove">Tách nền PNG</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <button class="btn btn-primary" style="width:100%; margin-top:14px;" onclick="generateImages()">
+                    Tạo hình ảnh
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 2: Center Preview & 4 Thumbnails -->
+            <div class="center-col">
+              <div class="navy-card preview-card">
+                <div class="navy-card-header">
+                  <div style="display:flex; align-items:center; gap:8px;">
+                    <span>Kết quả &amp; tiến trình</span>
+                    <span class="pill-teal" id="preview-ratio-pill">Khung 9:16</span>
+                  </div>
+                  <div style="display:flex; gap:6px;">
+                    <button class="header-icon-btn" title="Yêu thích">☆</button>
+                    <button class="header-icon-btn" title="Tải xuống">↓</button>
+                    <button class="header-icon-btn" title="Xem lớn">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="preview-canvas" id="main-preview-canvas">
+                  <div class="empty-icon-box">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                  </div>
+                  <div class="empty-state-badge">CHƯA CÓ HÌNH ẢNH NÀO</div>
+                  <div style="color:var(--text-secondary); font-size:12px; text-align:center; max-width:260px;">
+                    Nhập mô tả ảnh, chọn phong cách bên trái rồi nhấn <strong>Tạo hình ảnh</strong> để bắt đầu
+                  </div>
+                  <div class="floating-tools">
+                    <button class="icon-btn" title="Chỉnh sửa"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg></button>
+                    <button class="icon-btn" title="Tạo lại" onclick="generateImages()"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+                    <button class="icon-btn" title="Chuyển thành Video" onclick="switchView('video-gen')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></button>
+                    <button class="icon-btn" title="Thay trang phục" onclick="switchView('outfit-swap')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="thumb-strip" id="thumb-strip">
+                <div class="thumb-slot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+                <div class="thumb-slot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+                <div class="thumb-slot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+                <div class="thumb-slot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+              </div>
+            </div>
+
+            <!-- Col 3: Right History -->
+            <div class="col-scroll">
+              <div class="navy-card" style="flex:1; display:flex; flex-direction:column;">
+                <div class="navy-card-header">
+                  <span>Lịch sử</span>
+                  <button class="pill-white-btn" onclick="switchView('library')">Xem tất cả</button>
+                </div>
+                <div class="navy-card-body" style="overflow-y:auto; flex:1;">
+                  <div id="history-list" class="history-list"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Thay đổi trang phục (3-column matching screenshot) -->
+        <section id="view-outfit-swap" class="view-panel">
+          <div class="studio-3col">
+            <!-- Col 1: Controls -->
+            <div class="col-scroll">
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Ảnh người mẫu &amp; trang phục *</span></div>
+                <div class="navy-card-body">
+                  <div style="display:grid; grid-template-columns:1fr 24px 1fr; gap:6px; align-items:center;">
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Người mẫu</span><span class="pill-green">#1</span></div>
+                      <input id="swap-person" type="file" accept="image/*" style="display:none;">
+                      <div id="swap-person-box" class="dropzone" style="padding:8px; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;" onclick="document.getElementById('swap-person').click()">
+                        <span style="font-size:11.5px;">+ Tải ảnh lên</span>
+                      </div>
+                      <div style="display:flex; gap:4px; margin-top:5px;">
+                        <button class="btn btn-secondary btn-sm" style="flex:1;" onclick="openLibraryPickerForSwap('person')">Thư viện</button>
+                        <button class="btn btn-danger btn-sm" onclick="clearSwapSlot('person')">🗑</button>
+                      </div>
+                    </div>
+
+                    <button class="icon-btn" title="Đổi chỗ #1 ⇄ #2" onclick="swapOutfitSlots()" style="margin-top:16px;">⇄</button>
+
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Trang phục</span><span class="pill-green">#2</span></div>
+                      <input id="swap-garment" type="file" accept="image/*" style="display:none;">
+                      <div id="swap-garment-box" class="dropzone" style="padding:8px; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;" onclick="document.getElementById('swap-garment').click()">
+                        <span style="font-size:11.5px;">+ Tải ảnh lên</span>
+                      </div>
+                      <div style="display:flex; gap:4px; margin-top:5px;">
+                        <button class="btn btn-secondary btn-sm" style="flex:1;" onclick="openLibraryPickerForSwap('garment')">Thư viện</button>
+                        <button class="btn btn-danger btn-sm" onclick="clearSwapSlot('garment')">🗑</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="field-header"><span>Ghi chú thêm</span><span class="pill-green">Tùy chọn</span></div>
+                  <input id="swap-prompt" type="text" placeholder="VD: Giữ nguyên giày trắng, vừa vặn dáng người...">
+                </div>
+              </div>
+
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Cấu hình thay đổi trang phục</span><span class="pill-teal">Muse Try-On</span></div>
+                <div class="navy-card-body">
+                  <div class="account-status-card">
+                    <span style="font-weight:600; font-size:12px;">Tài khoản Muse AI</span>
+                    <span id="swap-pool-ready" style="font-size:11.5px; color:var(--success); font-weight:600;">● 0/0 TK sẵn sàng ✓</span>
+                  </div>
+                  <select id="swap-account-select" style="margin-bottom:8px;">
+                    <option value="">🔄 Tự động xoay vòng tài khoản...</option>
+                  </select>
+                  <div class="field-header" style="margin-top:4px;"><span>Tỷ lệ khung hình</span><span class="pill-green" id="swap-ratio-pill">9:16</span></div>
+                  <div class="ratio-grid" id="swap-ratio-grid">
+                    <button class="ratio-btn" data-swap-ratio="1:1">1:1</button>
+                    <button class="ratio-btn" data-swap-ratio="16:9">16:9</button>
+                    <button class="ratio-btn active" data-swap-ratio="9:16">9:16</button>
+                    <button class="ratio-btn" data-swap-ratio="4:3">4:3</button>
+                    <button class="ratio-btn" data-swap-ratio="3:4">3:4</button>
+                    <button class="ratio-btn" data-swap-ratio="3:2">3:2</button>
+                  </div>
+                  <label style="display:flex; align-items:center; gap:6px; margin-top:9px; font-size:12px; color:var(--text-secondary); cursor:pointer;">
+                    <input id="swap-auto-ratio" type="checkbox" checked style="width:auto;" onchange="autoMatchSwapRatio()">
+                    Tự động khớp tỷ lệ theo ảnh người mẫu
+                  </label>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px;">
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Số ảnh tạo</span></div>
+                      <select id="swap-count"></select>
+                    </div>
+                    <div>
+                      <div class="field-header" style="margin-top:0;"><span>Phông nền</span></div>
+                      <select id="swap-bg-mode"></select>
+                    </div>
+                  </div>
+                  <button class="btn btn-primary" style="width:100%; margin-top:12px;" onclick="runOutfitSwap()">👕 Thay đổi trang phục</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 2: Center Preview -->
+            <div class="center-col">
+              <div class="navy-card preview-card">
+                <div class="navy-card-header">
+                  <span>Kết quả &amp; tiến trình</span>
+                  <span class="pill-teal" id="swap-preview-ratio-pill">Khung 9:16</span>
+                </div>
+                <div class="preview-canvas" id="swap-result">
+                  <div class="empty-icon-box">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                  </div>
+                  <div class="empty-state-badge">CHƯA CÓ ẢNH KẾT QUẢ</div>
+                  <div style="color:var(--text-secondary); font-size:12px; text-align:center; max-width:260px;">
+                    Tải lên <strong>Ảnh người mẫu (#1)</strong> và <strong>Ảnh trang phục (#2)</strong> bên trái, sau đó nhấn <strong>Thay đổi trang phục</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="thumb-strip" id="swap-thumb-strip">
+                <div class="thumb-slot">🖼</div><div class="thumb-slot">🖼</div><div class="thumb-slot">🖼</div><div class="thumb-slot">🖼</div>
+              </div>
+            </div>
+
+            <!-- Col 3: Right History -->
+            <div class="col-scroll">
+              <div class="navy-card" style="flex:1; display:flex; flex-direction:column;">
+                <div class="navy-card-header"><span>Lịch sử</span><button class="pill-white-btn" onclick="switchView('library')">Xem tất cả</button></div>
+                <div class="navy-card-body" style="overflow-y:auto; flex:1;"><div id="swap-history-list" class="history-list"></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Tạo video (3-column matching screenshots) -->
+        <section id="view-video-gen" class="view-panel">
+          <div class="studio-3col">
+            <!-- Col 1: Controls -->
+            <div class="col-scroll">
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Prompt chuyển động &amp; cảnh quay *</span></div>
+                <div class="navy-card-body">
+                  <textarea id="vid-prompt" rows="4" placeholder="Mô tả chủ thể, chuyển động, hành động, bối cảnh, ánh sáng..."></textarea>
+                  <div style="display:flex; gap:6px; margin-top:8px;">
+                    <button class="btn btn-secondary btn-sm" onclick="openVideoTemplates()">📚 Mẫu</button>
+                    <button class="btn btn-danger btn-sm" onclick="document.getElementById('vid-prompt').value=''">Xóa</button>
+                  </div>
+                  <div class="field-header"><span>Chế độ</span><span class="pill-green">Hỗ trợ tối đa 6 ảnh tham chiếu</span></div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">
+                    <button class="ratio-btn" id="vid-mode-text" onclick="setVideoMode('text')">Văn bản → Video</button>
+                    <button class="ratio-btn active" id="vid-mode-ref" onclick="setVideoMode('ref')">Ảnh tham chiếu → Video</button>
+                  </div>
+                  <div id="vid-ref-box">
+                    <div class="field-header"><span>Ảnh tham chiếu (Tối đa 6 ảnh)</span><span class="pill-green" id="vid-ref-pill">0/6 ảnh</span></div>
+                    <input id="vid-ref-input" type="file" accept="image/*" multiple style="display:none;">
+                    <div class="dropzone" onclick="document.getElementById('vid-ref-input').click()">Nhấn / kéo thả ảnh tham chiếu (tối đa 6)</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Cấu hình tạo Video</span><span class="pill-teal">Muse Video</span></div>
+                <div class="navy-card-body">
+                  <div class="account-status-card">
+                    <span style="font-weight:600; font-size:12px;">Tài khoản Muse AI</span>
+                    <span id="vid-pool-ready" style="font-size:11.5px; color:var(--success); font-weight:600;">● 0/0 TK sẵn sàng ✓</span>
+                  </div>
+                  <select id="vid-account-select" style="margin-bottom:6px;"><option value="">🔄 Tự động xoay vòng tài khoản...</option></select>
+                  <select id="vid-provider" style="margin-bottom:8px;"></select>
+
+                  <div class="field-header" style="margin-top:4px;"><span>Tỷ lệ khung hình</span><span class="pill-green" id="vid-ratio-pill">9:16</span></div>
+                  <div class="ratio-grid">
+                    <button class="ratio-btn" data-vid-ratio="1:1">1:1</button>
+                    <button class="ratio-btn" data-vid-ratio="16:9">16:9</button>
+                    <button class="ratio-btn active" data-vid-ratio="9:16">9:16</button>
+                    <button class="ratio-btn" data-vid-ratio="4:3">4:3</button>
+                    <button class="ratio-btn" data-vid-ratio="3:4">3:4</button>
+                    <button class="ratio-btn" data-vid-ratio="3:2">3:2</button>
+                  </div>
+
+                  <div class="field-header"><span>Thời lượng video (giây)</span><span class="pill-green" id="vid-dur-pill">8 giây</span></div>
+                  <div id="vid-dur-grid" style="display:grid; grid-template-columns:repeat(5, 1fr); gap:5px;"></div>
+
+                  <div class="field-header"><span>Khóa bảo toàn nhân vật &amp; màu sắc</span><span class="pill-green">Luôn áp dụng</span></div>
+                  <label style="display:flex; align-items:flex-start; gap:6px; font-size:11.5px; color:var(--text-secondary); margin-bottom:6px;">
+                    <input id="vid-char-lock" type="checkbox" checked style="width:auto; margin-top:2px;">
+                    <span><strong>Character-Identity Lock</strong>: Giữ nguyên khuôn mặt, kiểu tóc, trang phục, vóc dáng &amp; sản phẩm</span>
+                  </label>
+                  <label style="display:flex; align-items:flex-start; gap:6px; font-size:11.5px; color:var(--text-secondary);">
+                    <input id="vid-color-lock" type="checkbox" checked style="width:auto; margin-top:2px;">
+                    <span><strong>Neutral-Color Lock</strong>: Màu sắc trung tính tự nhiên, không ám vàng / warm tint</span>
+                  </label>
+
+                  <div class="field-header"><span>Số clip / prompt</span><span class="pill-green">Tối đa 4 clip / lần</span></div>
+                  <select id="vid-count"><option value="1">1</option></select>
+
+                  <button class="btn btn-primary" style="width:100%; margin-top:12px;" onclick="generateVideo()">🎥 Tạo Video</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 2: Center Preview -->
+            <div class="center-col">
+              <div class="navy-card preview-card">
+                <div class="navy-card-header">
+                  <span>Kết quả &amp; tiến trình</span>
+                  <span class="pill-teal" id="vid-preview-pill">Khung 9:16 • 8s</span>
+                </div>
+                <div class="preview-canvas" id="vid-result">
+                  <div class="empty-icon-box">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                  </div>
+                  <div class="empty-state-badge">CHƯA CÓ VIDEO NÀO</div>
+                  <div style="color:var(--text-secondary); font-size:12px; text-align:center; max-width:280px;">
+                    Nhập prompt cảnh quay bên trái rồi nhấn <strong>Tạo Video</strong> — kết quả sẽ hiển thị đầy đủ theo đúng tỷ lệ tại đây.
+                  </div>
+                </div>
+              </div>
+              <div class="thumb-strip" id="vid-thumb-strip">
+                <div class="thumb-slot">🎬</div><div class="thumb-slot">🎬</div><div class="thumb-slot">🎬</div><div class="thumb-slot">🎬</div>
+              </div>
+            </div>
+
+            <!-- Col 3: Right History -->
+            <div class="col-scroll">
+              <div class="navy-card" style="flex:1; display:flex; flex-direction:column;">
+                <div class="navy-card-header"><span>Lịch sử</span><button class="pill-white-btn" onclick="switchView('library')">Xem tất cả</button></div>
+                <div class="navy-card-body" style="overflow-y:auto; flex:1;"><div id="vid-history-list" class="history-list"></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Review Affiliate (Feature 003) -->
+        <section id="view-product-review" class="view-panel" style="overflow-y:auto;">
+          <div style="display:grid; grid-template-columns:360px 1fr; gap:14px; max-width:1280px;">
+            <!-- Left: Product Inputs & Config -->
+            <div style="display:grid; gap:12px; align-content:start;">
+              <div class="navy-card">
+                <div class="navy-card-header"><span>1. Ảnh &amp; Thông tin Sản phẩm</span><span class="pill-teal">Affiliate</span></div>
+                <div class="navy-card-body" style="display:grid; gap:9px;">
+                  <input id="pr-name" type="text" placeholder="Tên sản phẩm (VD: Máy ép chậm mini)">
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                    <select id="pr-category"></select>
+                    <select id="pr-interaction"></select>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                    <select id="pr-region"></select>
+                    <select id="pr-style"></select>
+                  </div>
+                  <div>
+                    <div class="field-header" style="margin-top:0;"><span>Ảnh sản phẩm (#1)</span></div>
+                    <input id="pr-img-product" type="file" accept="image/*">
+                  </div>
+                  <div>
+                    <div class="field-header" style="margin-top:0;"><span>Ảnh người mẫu / bối cảnh (tùy chọn)</span></div>
+                    <input id="pr-img-model" type="file" accept="image/*">
+                  </div>
+                  <div style="display:flex; gap:10px; font-size:12px; color:var(--text-secondary);">
+                    <label style="display:flex; align-items:center; gap:4px;"><input id="pr-preserve-labels" type="checkbox" checked style="width:auto;"> Giữ nhãn bao bì</label>
+                    <label style="display:flex; align-items:center; gap:4px;"><input id="pr-pov-hands" type="checkbox" style="width:auto;"> POV chỉ quay tay</label>
+                  </div>
+                  <div style="display:flex; gap:8px;">
+                    <button class="btn btn-secondary" style="flex:1;" onclick="analyzeProduct()">Phân tích ảnh</button>
+                    <button class="btn btn-primary" style="flex:1;" onclick="generateProductScript()">Sinh kịch bản</button>
+                  </div>
+                  <div id="pr-analysis-box" class="mono" style="background:#F8FAFC; padding:8px; border-radius:7px; border:1px solid var(--border-subtle); display:none;"></div>
+                </div>
+              </div>
+
+              <div class="navy-card">
+                <div class="navy-card-header"><span>3. Xuất Video Review Hoàn Chỉnh</span></div>
+                <div class="navy-card-body" style="display:grid; gap:9px;">
+                  <select id="pr-voice-id"></select>
+                  <button class="btn btn-primary" onclick="mergeProductReview()">🎬 Ghép Video + Lồng tiếng + SRT</button>
+                  <div id="pr-final-video"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Scenes Script & Per-Scene Actions -->
+            <div class="navy-card" style="align-self:start;">
+              <div class="navy-card-header"><span>2. Kịch bản &amp; Phân cảnh Review</span><span class="pill-teal" id="pr-scenes-count">0 cảnh</span></div>
+              <div class="navy-card-body" id="pr-scenes-list" style="display:grid; gap:12px;">
+                <div style="color:var(--text-muted);">Tải ảnh sản phẩm và nhấn <strong>Phân tích ảnh → Sinh kịch bản</strong> ở bên trái để bắt đầu.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Giọng Nói AI (Local) -->
+        <section id="view-voice" class="view-panel" style="overflow-y:auto;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:1050px;">
+            <div class="navy-card">
+              <div class="navy-card-header"><span>Giọng Nói AI (VieNeu-TTS Offline / Cloud)</span><span class="pill-teal">Local TTS</span></div>
+              <div class="navy-card-body" style="display:grid; gap:10px;">
+                <select id="voice-engine">
+                  <option value="vieneu">VieNeu-TTS (Offline Tiếng Việt)</option>
+                  <option value="elevenlabs">ElevenLabs TTS</option>
+                </select>
+                <select id="voice-id"></select>
+                <textarea id="voice-text" rows="4" placeholder="Nhập lời thoại tiếng Việt cần đọc..."></textarea>
+                <button class="btn btn-primary" onclick="generateVoice()">Tổng hợp giọng nói</button>
+              </div>
+            </div>
+            <div class="navy-card">
+              <div class="navy-card-header"><span>Nghe thử &amp; Kết quả Audio</span></div>
+              <div class="navy-card-body" id="voice-result" style="display:grid; place-items:center; min-height:240px; color:var(--text-muted);">
+                Nhập văn bản và nhấn Tổng hợp giọng nói.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Thư viện Media -->
+        <section id="view-library" class="view-panel" style="overflow-y:auto;">
+          <div class="navy-card">
+            <div class="navy-card-header">
+              <span>Thư viện Media Đã Tạo</span>
+              <button class="pill-white-btn" onclick="loadLibrary()">Làm mới</button>
+            </div>
+            <div class="navy-card-body">
+              <div id="library-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(190px, 1fr)); gap:12px;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View 2: Accounts, Gemini & Proxy -->
+        <section id="view-accounts" class="view-panel" style="overflow-y:auto;">
+          <div style="display:grid; gap:14px; max-width:1050px;">
+            <div class="navy-card">
+              <div class="navy-card-header">
+                <span>Thêm Tài khoản Muse.ai (Cookie)</span>
+                <a class="pill-white-btn" href="/admin/extension.zip" style="text-decoration:none;">Tải Extension (.zip)</a>
+              </div>
+              <div class="navy-card-body" style="display:grid; gap:10px;">
+                <input id="acc-label" type="text" placeholder="Tên gợi nhớ (VD: Muse Account 01)">
+                <textarea id="acc-cookies" rows="3" class="mono" placeholder='[{"name":"session","value":"..."}] hoặc session=...'></textarea>
+                <div><button class="btn btn-primary" onclick="addAccount()">Thêm vào Pool</button></div>
+              </div>
+            </div>
+
+            <div class="navy-card">
+              <div class="navy-card-header"><span>Danh sách Tài khoản Pool</span></div>
+              <div class="navy-card-body">
+                <table>
+                  <thead><tr><th>Tên</th><th>Trạng thái</th><th>Cookies</th><th>Quota</th><th>Hành động</th></tr></thead>
+                  <tbody id="accounts-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Cấu hình Gemini API</span></div>
+                <div class="navy-card-body" style="display:grid; gap:10px;">
+                  <input id="gemini-key" type="password" placeholder="Gemini API Key (AIza...)">
+                  <input id="gemini-model" type="text" value="gemini-2.5-flash">
+                  <div style="display:flex; gap:8px;">
+                    <button class="btn btn-primary" onclick="saveGemini()">Lưu Key</button>
+                    <button class="btn btn-secondary" onclick="testGemini()">Kiểm tra</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="navy-card">
+                <div class="navy-card-header"><span>Cấu hình Proxy</span></div>
+                <div class="navy-card-body" style="display:grid; gap:10px;">
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                    <select id="proxy-scheme"><option value="http">http</option><option value="socks5">socks5</option></select>
+                    <select id="proxy-enabled"><option value="false">Tắt</option><option value="true">Bật</option></select>
+                  </div>
+                  <div style="display:grid; grid-template-columns:2fr 1fr; gap:8px;">
+                    <input id="proxy-host" type="text" placeholder="127.0.0.1">
+                    <input id="proxy-port" type="number" value="8080">
+                  </div>
+                  <div style="display:flex; gap:8px;">
+                    <button class="btn btn-primary" onclick="saveProxy()">Lưu Proxy</button>
+                    <button class="btn btn-secondary" onclick="testProxy()">Test độ trễ</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View 3: Gateway / Logs -->
+        <section id="view-chat-test" class="view-panel" style="overflow-y:auto;">
+          <div class="navy-card" style="max-width:900px;">
+            <div class="navy-card-header"><span>Kiểm thử OpenAI Gateway (/v1/chat/completions)</span></div>
+            <div class="navy-card-body" style="display:grid; gap:10px;">
+              <select id="chat-model"><option value="muse">muse</option><option value="gemini-2.5-flash">gemini-2.5-flash</option></select>
+              <textarea id="chat-prompt" rows="3" placeholder="Nhập nội dung thử nghiệm..."></textarea>
+              <div><button class="btn btn-primary" onclick="sendChatTest()">Gửi Request</button></div>
+              <pre id="chat-output" class="mono" style="background:#F8FAFC; padding:12px; border-radius:8px; border:1px solid var(--border-subtle); white-space:pre-wrap;">Chưa có phản hồi.</pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- View: Video AI Studio (LumReels) -->
+        <section id="view-video-ai-studio" class="view-panel" style="overflow-y:auto;">
+          <div style="background:#0B1E36; color:#FFFFFF; border-radius:14px; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px; box-shadow:0 4px 14px rgba(11,30,54,0.12);">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <div style="width:38px; height:38px; border-radius:10px; background:rgba(255,255,255,0.12); display:flex; align-items:center; justify-content:center; font-size:18px;">🎬</div>
+              <div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <strong style="font-size:16px; font-weight:700;">Video AI Studio</strong>
+                  <span id="lum-total-styles-badge" style="background:rgba(13,148,136,0.22); color:#5EEAD4; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px;">77 Style</span>
+                </div>
+                <div style="font-size:12px; color:#CBD5E1; margin-top:2px;">Viết kịch bản, đồng bộ giọng đọc AI &amp; hiệu ứng âm thanh khớp từng khung hình</div>
+              </div>
+            </div>
+            <span id="lum-toolchain-pill" style="background:rgba(13,148,136,0.2); color:#5EEAD4; border:1px solid rgba(94,234,212,0.35); font-size:12px; font-weight:600; padding:5px 12px; border-radius:999px; white-space:nowrap;">● Sẵn sàng hoạt động</span>
+          </div>
+
+          <div style="display:grid; grid-template-columns:minmax(240px,1.05fr) minmax(280px,1.25fr) minmax(240px,1.1fr) minmax(280px,1.25fr); gap:14px; align-items:start;">
+            <!-- Col 1: Topic + Host + Action -->
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:14px; display:flex; flex-direction:column; gap:12px;">
+                <div>
+                  <div style="font-size:11px; font-weight:700; letter-spacing:0.04em; color:#EA580C; background:#FFF7ED; display:inline-block; padding:3px 8px; border-radius:6px; margin-bottom:8px;">CHỦ ĐỀ / NỘI DUNG VIDEO *</div>
+                  <textarea id="lum-topic" rows="9" placeholder="Ví dụ: Quy tắc 50/30/20 giúp bạn không bao giờ cháy túi cuối tháng..." style="width:100%; border:1px solid #E2E8F0; border-radius:10px; padding:10px 12px; font-size:13px; resize:vertical; font-family:inherit; background:#FFFFFF; color:var(--text-primary);"></textarea>
+                </div>
+                <div>
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+                    <span style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:2px 8px; border-radius:6px;">THƯƠNG HIỆU KÊNH (HOST)</span>
+                    <span style="font-size:11px; font-weight:600; color:#0D9488; background:#CCFBF1; padding:2px 8px; border-radius:999px;">Tự lưu</span>
+                  </div>
+                  <input id="lum-host" type="text" placeholder="Tên kênh (vd: BẢN TIN AI)" style="width:100%; border:1px solid #E2E8F0; border-radius:10px; padding:8px 12px; font-size:13px; background:#FFFFFF; color:var(--text-primary);" oninput="try{localStorage.setItem('lum_host',this.value)}catch(e){}" />
+                </div>
+              </div>
+              <button id="lum-script-btn" type="button" onclick="previewLumScript()" style="width:100%; background:#0D9488; color:#FFFFFF; border:none; border-radius:12px; padding:12px 16px; font-size:13.5px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; box-shadow:0 4px 12px rgba(13,148,136,0.22);">📝 Viết Kịch Bản (Gemini)</button>
+            </div>
+
+            <!-- Col 2: Category & Style & Config -->
+            <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:14px; display:flex; flex-direction:column; gap:10px;">
+              <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:3px 8px; border-radius:6px;">CHỌN STYLE THEO DANH MỤC</span>
+                <span id="lum-cat-count-badge" style="font-size:11px; font-weight:700; color:#0D9488; background:#CCFBF1; padding:2px 8px; border-radius:999px;">9 thư mục</span>
+              </div>
+              <select id="lum-category" onchange="onLumCategoryChange()" style="width:100%; border:1px solid #E2E8F0; border-radius:10px; padding:9px 10px; font-size:13px; font-weight:600; background:#FFFFFF; color:var(--text-primary);"></select>
+              <div id="lum-style-picker" style="position:relative; width:100%;">
+                <input type="hidden" id="lum-style" value="201" />
+                <button id="lum-style-btn" type="button" onclick="toggleLumStyleMenu()" style="width:100%; border:1px solid #E2E8F0; border-radius:10px; padding:9px 10px; font-size:13px; font-weight:600; background:#FFFFFF; color:var(--text-primary); display:flex; align-items:center; justify-content:space-between; gap:8px; text-align:left; cursor:pointer;">
+                  <span id="lum-style-btn-label" style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; min-width:0;">201 — Tin Tức &amp; Hồ Sơ Pro</span>
+                  <span style="font-size:11px; color:#64748B; flex-shrink:0;">▾</span>
+                </button>
+                <div id="lum-style-menu" style="display:none; position:absolute; top:calc(100% + 4px); left:0; right:0; max-height:320px; overflow-y:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:12px; box-shadow:0 10px 25px rgba(15,23,42,0.14); z-index:60; padding:6px;"></div>
+              </div>
+              <div id="lum-style-preview" style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:10px; padding:10px 12px; font-size:12px;">
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:4px;">
+                  <strong id="lum-style-preview-title" style="color:#0B1E36; font-size:12.5px;">Đang tải...</strong>
+                  <span id="lum-style-preview-cat" style="background:#CCFBF1; color:#0F766E; font-size:10.5px; font-weight:600; padding:2px 7px; border-radius:999px; white-space:nowrap;"></span>
+                </div>
+                <div id="lum-style-preview-desc" style="color:var(--text-secondary); line-height:1.45;"></div>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                <div>
+                  <div style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; display:inline-block; padding:2px 7px; border-radius:6px; margin-bottom:5px;">THỜI LƯỢNG</div>
+                  <select id="lum-duration" onchange="updateLumResultMeta()" style="width:100%; border:1px solid #E2E8F0; border-radius:9px; padding:8px; font-size:12.5px; background:#FFFFFF;"></select>
+                </div>
+                <div>
+                  <div style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; display:inline-block; padding:2px 7px; border-radius:6px; margin-bottom:5px;">TỶ LỆ KHUNG</div>
+                  <select id="lum-ratio" onchange="updateLumResultMeta()" style="width:100%; border:1px solid #E2E8F0; border-radius:9px; padding:8px; font-size:12.5px; background:#FFFFFF;"></select>
+                </div>
+              </div>
+              <div>
+                <div style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; display:inline-block; padding:2px 7px; border-radius:6px; margin-bottom:6px;">GIỌNG ĐỌC AI &amp; ÂM THANH</div>
+                <div style="display:flex; gap:6px; margin-bottom:8px;">
+                  <select id="lum-voice" style="flex:1; min-width:0; border:1px solid #E2E8F0; border-radius:9px; padding:8px; font-size:12.5px; background:#FFFFFF;"></select>
+                  <button id="lum-voice-preview-btn" type="button" onclick="previewLumVoice()" style="border:1px solid #99F6E4; background:#CCFBF1; color:#0F766E; border-radius:9px; padding:8px 10px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap;">🔊 Nghe thử</button>
+                </div>
+                <audio id="lum-preview-audio" style="display:none;"></audio>
+                <select id="lum-audio-mode" style="width:100%; border:1px solid #E2E8F0; border-radius:9px; padding:8px; font-size:12.5px; background:#FFFFFF;"></select>
+              </div>
+            </div>
+
+            <!-- Col 3: Video Result -->
+            <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:14px; display:flex; flex-direction:column; gap:10px; min-height:280px;">
+              <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:3px 8px; border-radius:6px;">VIDEO KẾT QUẢ</span>
+                <span id="lum-result-meta" style="font-size:11px; font-weight:700; color:#0D9488; background:#CCFBF1; padding:2px 8px; border-radius:999px;">9:16 · 30s</span>
+              </div>
+              <div id="lum-video-stage" style="flex:1; min-height:220px; border:1px dashed #E2E8F0; border-radius:12px; background:#F8FAFC; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:12px; text-align:center; color:var(--text-secondary); font-size:12.5px;">
+                <div style="font-size:28px; margin-bottom:6px;">🎬</div>
+                <div>Video hoàn tất sẽ hiển thị tại đây</div>
+              </div>
+            </div>
+
+            <!-- Col 4: Progress & Logs + History -->
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:14px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; justify-content:space-between;">
+                  <span style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:3px 8px; border-radius:6px;">TIẾN ĐỘ &amp; NHẬT KÝ</span>
+                  <span id="lum-step-pill" style="font-size:11px; font-weight:700; color:#C2410C; background:#FFEDD5; padding:2px 8px; border-radius:999px;">SẴN SÀNG</span>
+                </div>
+                <div style="width:100%; height:6px; background:#E2E8F0; border-radius:999px; overflow:hidden;">
+                  <div id="lum-progress-bar" style="width:0%; height:100%; background:#0D9488; transition:width 0.3s ease;"></div>
+                </div>
+                <div id="lum-step-text" style="font-size:12px; font-weight:600; color:#0B1E36;">Chờ khởi tạo job mới...</div>
+                <div id="lum-log-list" style="max-height:130px; overflow-y:auto; display:flex; flex-direction:column; gap:4px; font-size:11.5px; color:var(--text-secondary); background:#F8FAFC; border:1px solid #E2E8F0; border-radius:8px; padding:8px;">
+                  <div>Chưa có nhật ký chạy.</div>
+                </div>
+              </div>
+
+              <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:14px; display:flex; flex-direction:column; gap:10px;">
+                <div style="display:flex; align-items:center; justify-content:space-between;">
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <span style="font-size:11px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:3px 8px; border-radius:6px;">LỊCH SỬ VIDEO AI</span>
+                    <span id="lum-history-count" style="font-size:11px; font-weight:700; color:#0D9488; background:#CCFBF1; padding:2px 8px; border-radius:999px;">0 video</span>
+                  </div>
+                  <button type="button" onclick="clearLumHistory()" style="border:1px solid #FECACA; background:#FEF2F2; color:#DC2626; font-size:11px; font-weight:700; padding:3px 8px; border-radius:7px; cursor:pointer;">🗑 Xóa hết</button>
+                </div>
+                <div id="lum-history-list" style="max-height:260px; overflow-y:auto; display:flex; flex-direction:column; gap:8px;">
+                  <div style="font-size:12px; color:var(--text-secondary); text-align:center; padding:12px;">Chưa có video nào trong lịch sử.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width Script Review & Render Video -->
+          <div style="margin-top:14px; display:flex; flex-direction:column; gap:12px;">
+            <div id="lum-script-box" style="width:100%; background:#FFFFFF; border:1px solid #E2E8F0; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,0.04); padding:16px; display:flex; flex-direction:column; gap:10px;">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span style="font-size:11.5px; font-weight:700; color:#C2410C; background:#FFF7ED; padding:3px 10px; border-radius:6px;">KỊCH BẢN LỜI THOẠI (XEM &amp; CHỈNH SỬA TRƯỚC KHI RENDER)</span>
+                  <span id="lum-script-meta" style="font-size:11.5px; font-weight:700; color:#0D9488; background:#CCFBF1; padding:3px 10px; border-radius:999px;">Chưa viết</span>
+                </div>
+                <button type="button" onclick="clearLumScriptDraft()" style="border:1px solid #E2E8F0; background:#F8FAFC; color:#64748B; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:8px; cursor:pointer;" title="Xoá nháp">✕ Xoá nháp</button>
+              </div>
+              <div style="display:grid; grid-template-columns:1.6fr 1fr; gap:14px; align-items:stretch;">
+                <textarea id="lum-script-narration" rows="7" placeholder="Bước 1: Nhập chủ đề phía trên rồi bấm '📝 Viết Kịch Bản (Gemini)' để AI viết lời thoại tại đây. Bạn có thể đọc và sửa lại câu chữ trước khi bấm Render Video..." style="width:100%; min-height:160px; border:1px solid #E2E8F0; border-radius:10px; padding:12px 14px; font-size:13.5px; line-height:1.55; resize:vertical; font-family:inherit; background:#F8FAFC; color:var(--text-primary);" oninput="updateLumScriptWordCount()"></textarea>
+                <div id="lum-script-scenes" style="display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--text-secondary); background:#F8FAFC; border:1px solid #E2E8F0; border-radius:10px; padding:10px 12px; overflow-y:auto; max-height:220px;">
+                  <div style="color:#94A3B8;">Phân cảnh gợi ý sẽ hiển thị tại đây sau khi viết kịch bản...</div>
+                </div>
+              </div>
+            </div>
+            <button id="lum-submit-btn" type="button" onclick="submitLumReelsJob()" style="width:100%; background:#0B1E36; color:#FFFFFF; border:none; border-radius:12px; padding:14px 20px; font-size:14.5px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; box-shadow:0 4px 14px rgba(11,30,54,0.2);">▶ Render Video</button>
+          </div>
+        </section>
+
+        <!-- View 4: Upcoming Features -->
+        <section id="view-upcoming" class="view-panel">
+          <div class="navy-card" style="max-width:720px;">
+            <div class="navy-card-header"><span>Phân hệ đang phát triển theo Spec Kit</span></div>
+            <div class="navy-card-body">
+              <p style="margin:0; color:var(--text-secondary);">
+                Khung nền <strong>Feature 001</strong> đã hoàn tất. Các phân hệ tạo ảnh/video/TTS (<em>Feature 002</em>), Review Affiliate (<em>003</em>), F&amp;B 10 Bước (<em>004</em>), LumReels (<em>005</em>) và Series/Drama/Story (<em>006</em>) sẽ được kích hoạt lần lượt.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div id="prompt-templates-modal" class="modal-backdrop" onclick="if(event.target===this) closePromptTemplates()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span>Thư viện Prompt mẫu</span>
+        <button class="icon-btn" onclick="closePromptTemplates()">✕</button>
+      </div>
+      <div id="prompt-templates-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="swap-lib-modal" class="modal-backdrop" onclick="if(event.target===this) closeSwapLibraryPicker()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span id="swap-lib-title">Chọn ảnh từ Thư viện</span>
+        <button class="icon-btn" onclick="closeSwapLibraryPicker()">✕</button>
+      </div>
+      <div id="swap-lib-body" class="modal-body" style="grid-template-columns:repeat(auto-fill, minmax(140px, 1fr));"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/web/js/studio.js"></script>
+</body>
+</html>

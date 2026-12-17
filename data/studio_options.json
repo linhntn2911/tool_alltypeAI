@@ -1,0 +1,80 @@
+{
+  "aspect_ratios": [
+    {
+      "id": "1:1",
+      "label": "1:1",
+      "description": "1:1 • Vuông"
+    },
+    {
+      "id": "16:9",
+      "label": "16:9",
+      "description": "16:9 • Ngang YouTube"
+    },
+    {
+      "id": "9:16",
+      "label": "9:16",
+      "description": "9:16 • Dọc Reels/TikTok"
+    },
+    {
+      "id": "4:3",
+      "label": "4:3",
+      "description": "4:3 • Cổ điển"
+    },
+    {
+      "id": "3:4",
+      "label": "3:4",
+      "description": "3:4 • Dọc Portrait"
+    },
+    {
+      "id": "3:2",
+      "label": "3:2",
+      "description": "3:2 • Ảnh máy cơ"
+    }
+  ],
+  "image_counts": [
+    {
+      "value": 1,
+      "label": "1"
+    },
+    {
+      "value": 2,
+      "label": "2"
+    },
+    {
+      "value": 4,
+      "label": "4"
+    }
+  ],
+  "image_backgrounds": [
+    {
+      "id": "default",
+      "label": "Mặc định",
+      "remove_background": false
+    },
+    {
+      "id": "remove",
+      "label": "Tách nền PNG",
+      "remove_background": true
+    }
+  ],
+  "video_providers": [
+    {
+      "id": "auto",
+      "label": "Tự động"
+    },
+    {
+      "id": "muse_video",
+      "label": "Muse Video"
+    },
+    {
+      "id": "google_veo",
+      "label": "Google Veo"
+    },
+    {
+      "id": "external_http",
+      "label": "External HTTP"
+    }
+  ],
+  "quality_prompt": "ultra sharp focus, high resolution, crisp intricate details, clean natural textures, professional lighting",
+  "default_negative_prompt": "blurry, out of focus, low resolution, pixelated, jpeg artifacts, distorted, watermark"
+}

@@ -1,0 +1,83 @@
+openapi: 3.1.0
+info:
+  title: TK Studio - Image, Video, Outfit Swap, Media Library & Voice API
+  version: 0.2.0
+paths:
+  /v1/images/generations:
+    post:
+      summary: Generate single or batch images (Muse / Gemini Multimodal / Imagen 3)
+      responses:
+        "200":
+          description: Generated image assets
+  /v1/images/edits:
+    post:
+      summary: Edit image or Virtual Try-On / Outfit Swap with reference images
+      responses:
+        "200":
+          description: Edited image asset
+  /studio/api/prompt/enhance:
+    post:
+      summary: Enhance user prompt using AI
+      responses:
+        "200":
+          description: Enhanced prompt text
+  /studio/api/media:
+    get:
+      summary: List and search Media Library assets
+      responses:
+        "200":
+          description: Array of media assets
+  /studio/api/media/{asset_id}:
+    delete:
+      summary: Delete a media asset
+      responses:
+        "200":
+          description: Deleted
+  /v1/media/{filename}:
+    get:
+      summary: Serve generated media file
+      responses:
+        "200":
+          description: Binary media stream
+  /v1/videos:
+    post:
+      summary: Create video generation task (Muse / Google Veo / External HTTP)
+      responses:
+        "200":
+          description: Video task created
+  /v1/videos/{task_id}:
+    get:
+      summary: Poll video generation task status and output URL
+      responses:
+        "200":
+          description: Task status
+  /v1/voice/status:
+    get:
+      summary: Get local VieNeu-TTS & voice engines status
+      responses:
+        "200":
+          description: Voice status
+  /v1/voice/load:
+    post:
+      summary: Load local VieNeu-TTS engine
+      responses:
+        "200":
+          description: Loaded status
+  /v1/voice/generate:
+    post:
+      summary: Synthesize speech (VieNeu-TTS / ElevenLabs / Gemini TTS / Muse)
+      responses:
+        "200":
+          description: Generated audio asset
+  /studio/api/voices:
+    get:
+      summary: List available voice profiles
+      responses:
+        "200":
+          description: Voice profiles
+  /studio/api/dub-video:
+    post:
+      summary: Dub a video with synthesized speech via FFmpeg
+      responses:
+        "200":
+          description: Dubbed MP4 asset

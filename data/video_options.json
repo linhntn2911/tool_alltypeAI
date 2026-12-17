@@ -1,0 +1,82 @@
+{
+  "durations": [
+    {
+      "seconds": 4,
+      "label": "4s",
+      "sub": "Nhanh 4s"
+    },
+    {
+      "seconds": 5,
+      "label": "5s",
+      "sub": "Chuẩn"
+    },
+    {
+      "seconds": 6,
+      "label": "6s",
+      "sub": "Vừa 6s"
+    },
+    {
+      "seconds": 8,
+      "label": "8s",
+      "sub": "Chuẩn 8s"
+    },
+    {
+      "seconds": 10,
+      "label": "10s",
+      "sub": "Dài"
+    }
+  ],
+  "clip_counts": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_reference_images": 6,
+  "locks": {
+    "character_identity_prompt": "STRICT CHARACTER-IDENTITY LOCK: preserve exact face, hairstyle, outfit, body proportions, and product from reference images",
+    "neutral_color_prompt": "NEUTRAL-COLOR LOCK: natural neutral color grading, no yellow cast, no warm tint"
+  },
+  "prompt_templates": [
+    {
+      "category": "THIÊN NHIÊN",
+      "items": [
+        "Flycam bay chậm qua thung lũng trà xanh mướt lúc bình minh, sương tan nhẹ",
+        "Dòng suối trong vắt chảy qua ghềnh đá phủ rêu, ánh nắng lấp lánh trên mặt nước",
+        "Cánh đồng hoa hướng dương đung đưa nhẹ trong gió chiều vàng ấm"
+      ]
+    },
+    {
+      "category": "ĐÔ THỊ",
+      "items": [
+        "Phố đi bộ về đêm lung linh ánh đèn vàng, dòng người tấp nập chuyển động mượt",
+        "Góc quay từ trên cao xuống giao lộ thành phố hiện đại lúc hoàng hôn",
+        "Quán cà phê vỉa hè buổi sáng nắng nhẹ, xe cộ lướt qua mờ hậu cảnh"
+      ]
+    },
+    {
+      "category": "QUẢNG CÁO",
+      "items": [
+        "Cận cảnh giọt serum rơi chậm xuống bề mặt nước, gợn sóng lan tỏa ánh sáng studio",
+        "Sản phẩm xoay chậm 360 độ trên bệ đá tối giản, ánh sáng viền sắc nét",
+        "Ly trà đào cam sả được rót đá lạnh slow motion, hơi nước mát lạnh bốc nhẹ"
+      ]
+    },
+    {
+      "category": "HÀNH ĐỘNG",
+      "items": [
+        "Vận động viên chạy nước rút trên đường đua dưới mưa nhẹ, camera tracking bám sát",
+        "Xe mô tô ôm cua trên đèo núi quanh co, góc quay thấp đầy tốc độ",
+        "Tàu vũ trụ bay xuyên qua vành đai thiên thạch phát sáng ngoài không gian"
+      ]
+    },
+    {
+      "category": "CẢM XÚC",
+      "items": [
+        "Cô gái mỉm cười nhìn qua khung cửa kính tàu hỏa khi cảnh đồng quê lướt qua",
+        "Đôi bạn trẻ cùng đi dạo trên bãi cát vắng lúc hoàng hôn tím dịu",
+        "Bàn tay ấm áp nâng tách trà nóng bên cửa sổ ngày mưa rơi nhẹ"
+      ]
+    }
+  ]
+}

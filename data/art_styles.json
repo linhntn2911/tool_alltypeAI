@@ -1,0 +1,107 @@
+[
+  {
+    "id": "default",
+    "name": "Mặc định",
+    "subtitle": "Tự nhiên",
+    "color": "#F97316",
+    "prompt_suffix": ""
+  },
+  {
+    "id": "realistic",
+    "name": "Chân thực",
+    "subtitle": "Ảnh 8K",
+    "color": "#EAB308",
+    "prompt_suffix": "photorealistic, 8K UHD, natural lighting, sharp focus, ultra detailed"
+  },
+  {
+    "id": "cinematic",
+    "name": "Điện ảnh",
+    "subtitle": "Màu phim",
+    "color": "#0EA5E9",
+    "prompt_suffix": "cinematic film still, anamorphic lens, dramatic color grading, shallow depth of field"
+  },
+  {
+    "id": "anime",
+    "name": "Anime",
+    "subtitle": "Ghibli",
+    "color": "#EC4899",
+    "prompt_suffix": "Studio Ghibli anime style, hand-painted background, soft cel shading, vibrant colors"
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk",
+    "subtitle": "Đèn Neon",
+    "color": "#06B6D4",
+    "prompt_suffix": "cyberpunk aesthetic, glowing neon lights, futuristic night atmosphere, high contrast"
+  },
+  {
+    "id": "3d_render",
+    "name": "3D Render",
+    "subtitle": "Pixar 3D",
+    "color": "#8B5CF6",
+    "prompt_suffix": "Pixar 3D animation style, Octane render, soft global illumination, expressive proportions"
+  },
+  {
+    "id": "watercolor",
+    "name": "Màu nước",
+    "subtitle": "Loang màu",
+    "color": "#3B82F6",
+    "prompt_suffix": "watercolor painting, soft pigment bleeding, textured cold-press paper, artistic brushstrokes"
+  },
+  {
+    "id": "oil_painting",
+    "name": "Sơn dầu",
+    "subtitle": "Cọ cổ điển",
+    "color": "#F97316",
+    "prompt_suffix": "classic oil painting on canvas, visible impasto brushwork, rich warm tones"
+  },
+  {
+    "id": "vector",
+    "name": "Vector",
+    "subtitle": "Hình phẳng",
+    "color": "#D946EF",
+    "prompt_suffix": "flat vector illustration, clean geometric shapes, crisp edges, modern graphic design"
+  },
+  {
+    "id": "product",
+    "name": "Sản phẩm",
+    "subtitle": "Studio TM",
+    "color": "#10B981",
+    "prompt_suffix": "commercial product photography, clean studio softbox lighting, crisp reflections, e-commerce aesthetic"
+  },
+  {
+    "id": "fantasy",
+    "name": "Fantasy",
+    "subtitle": "Sử thi",
+    "color": "#A855F7",
+    "prompt_suffix": "epic fantasy concept art, ethereal atmosphere, intricate magical details, dramatic lighting"
+  },
+  {
+    "id": "isometric",
+    "name": "Isometric",
+    "subtitle": "Góc 3D",
+    "color": "#F59E0B",
+    "prompt_suffix": "isometric 3D diorama view, clean miniature architecture, soft studio lighting"
+  },
+  {
+    "id": "pixel_art",
+    "name": "Pixel Art",
+    "subtitle": "Cổ điển",
+    "color": "#EF4444",
+    "prompt_suffix": "retro 16-bit pixel art, crisp pixel grid, nostalgic game sprite palette"
+  },
+  {
+    "id": "portrait",
+    "name": "Chân dung",
+    "subtitle": "Xóa phông",
+    "color": "#FB923C",
+    "prompt_suffix": "professional portrait photography, 85mm f/1.4 lens, creamy bokeh background, natural skin texture"
+  },
+  {
+    "id": "vintage_film",
+    "name": "Phim cổ",
+    "subtitle": "Hoài niệm",
+    "color": "#CA8A04",
+    "prompt_suffix": "vintage 35mm analog film, subtle film grain, warm nostalgic tones, Kodak Portra aesthetic"
+  }
+]
